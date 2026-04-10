@@ -1,0 +1,5 @@
+selenium
+pandas
+openpyxl
+google-genai
+python-dotenv
